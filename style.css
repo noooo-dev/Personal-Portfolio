@@ -1,0 +1,21 @@
+:root {
+  
+  --color-primary: #01EEFF;
+  --color-secondary: #323846;
+  --color-dark: #151925;
+  --color-light: #E5E7EB;
+  --color-white: #FFFFFF;
+
+ 
+  --font-heading: "Sen", sans-serif;
+  --font-body: "Inter", "Roboto", sans-serif;
+
+ 
+  --h1-size: 3rem;   
+  --h2-size: 2.25rem;
+  --h3-size: 1.5rem;  
+  --h4-size: 1.25rem; 
+  
+  --p-size: 1rem;    
+  --small-text: .875rem;
+}
